@@ -3,3 +3,16 @@
 HTTP代表超文本传输协议。
 
 * HTTP 介绍
+本节简要介绍HTTP协议。
+* HTTP 消息结构
+本节进行了详细的HTTP消息结构。
+* HTTP 方法
+本节将列出所有的HTTP方法，比如GET，POST，HEAD等
+* HTTP 头字段
+本节将列出所有HTTP标头字段。
+* HTTP 状态码
+本节将列出所有的HTTP状态代码。
+* HTTP 消息例子
+本节将举一个例子，关于HTTP请求和响应消息示例子。
+
+
